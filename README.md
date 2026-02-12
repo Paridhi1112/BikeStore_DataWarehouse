@@ -383,7 +383,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Paridhi Goyal**
 
 - GitHub: [@Paridhi1112](https://github.com/Paridhi1112)
-- LinkedIn: [Paridhi Goyal](https://linkedin.com/in/paridhi-goyal)
+- LinkedIn: [Paridhi Goyal](https://www.linkedin.com/in/paridhigoyal11/)
 
 **Project Link:** [https://github.com/Paridhi1112/BikeStore_DataWarehouse](https://github.com/Paridhi1112/BikeStore_DataWarehouse)
 
